@@ -18,7 +18,7 @@ An interactive command-line sales analytics project using **Python, Pandas, and 
 
 ## Run the project
 ```bash
-git clone https://github.com/itzkrutikam0re/sales-performance-dashboard.git
+git clone https://github.com/itzkrutikam0re/Sales-Performance-Dashboard.git
 cd sales-performance-dashboard
 python -m venv .venv
 ```
